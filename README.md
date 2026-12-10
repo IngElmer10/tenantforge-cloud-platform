@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Academic%20Prototype-64748B?style=flat-square)
 
-> **Alcance del proyecto:** prototipo académico exploratorio desarrollado como una versión propia durante el módulo de Infraestructura como Código del diplomado. No corresponde a la versión grupal finalmente defendida. Se conserva como evidencia del proceso de aprendizaje, diseño e implementación; no se presenta como producto terminado ni como un despliegue productivo.
+> **Descripción del proyecto:** prototipo académico desarrollado durante el Diplomado en Cloud Infrastructure & DevSecOps, enfocado en la automatización de infraestructura cloud y la gestión de entornos multi-tenant mediante Infrastructure as Code (IaC).
 
 ## Implementaciones conservadas en esta rama
 
