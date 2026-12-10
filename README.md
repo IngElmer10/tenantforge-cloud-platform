@@ -1,14 +1,18 @@
 # TenantForge · Plataforma de instituciones
 
+![Status](https://img.shields.io/badge/Status-Academic%20Prototype-64748B?style=flat-square)
+
+> **Alcance del proyecto:** prototipo académico exploratorio desarrollado como una versión propia durante el módulo de Infraestructura como Código del diplomado. No corresponde a la versión grupal finalmente defendida. Se conserva como evidencia del proceso de aprendizaje, diseño e implementación; no se presenta como producto terminado ni como un despliegue productivo.
+
 ## Implementaciones conservadas en esta rama
 
-El MVP TenantForge de esta entrega utiliza **`frontend/`, `backend/` e `infrastructure/`** y se inicia con `Start-Platform.ps1`. La aplicación que ya existía en el repositorio se conserva, sin reemplazar sus carpetas **`client/`, `server/` e `infra/`**; su documentación original está en [README_APLICACION_EXISTENTE.md](README_APLICACION_EXISTENTE.md). Son implementaciones diferentes: no se deben mezclar sus configuraciones ni iniciar ambas sobre los mismos puertos.
+El prototipo MVP TenantForge de este repositorio utiliza **`frontend/`, `backend/` e `infrastructure/`** y se inicia con `Start-Platform.ps1`. La aplicación que ya existía en el repositorio se conserva, sin reemplazar sus carpetas **`client/`, `server/` e `infra/`**; su documentación original está en [README_APLICACION_EXISTENTE.md](README_APLICACION_EXISTENTE.md). Son implementaciones diferentes: no se deben mezclar sus configuraciones ni iniciar ambas sobre los mismos puertos.
 
-## Informe integral de entrega
+## Documentación del prototipo
 
-Los ocho entregables del proyecto y la guía explicativa están integrados en un mismo informe, disponible en `entregables/TenantForge_Informe_Integral.docx` (editable) y `entregables/TenantForge_Informe_Integral.pdf` (con código y evidencias en un adjunto técnico). Las portadas dejan los nombres en blanco. La generación reproducible se documenta en `tools/documentation/README.md`.
+Los ocho entregables preparados para esta versión y la guía explicativa están integrados en un mismo informe, disponible en `entregables/TenantForge_Informe_Integral.docx` (editable) y `entregables/TenantForge_Informe_Integral.pdf` (con código y evidencias en un adjunto técnico). Las portadas dejan los nombres en blanco. La generación reproducible se documenta en `tools/documentation/README.md`.
 
-## Presentar el proyecto final
+## Ejecutar el prototipo local
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\Start-Platform.ps1
@@ -16,7 +20,7 @@ powershell -ExecutionPolicy Bypass -File .\Start-Platform.ps1
 
 Abre http://localhost:3000 para la página pública y su formulario; usa http://localhost:3000/login para administrar instituciones y solicitudes. Acceso local de demostración: `platform` / `platform123`. Cada tenant utiliza tres instancias AWS: frontend, backend y PostgreSQL, con color e identificador propios. Consulta la [arquitectura, preparación, operaciones y alcance verificado](docs/PLATFORM.md).
 
-La plataforma administra planes, crea instituciones independientes en AWS, ejecuta despliegues con Terraform o CloudFormation y registra operaciones de suspensión, reanudación, respaldo, restauración y monitoreo. La aplicación de asistencia descrita a continuación se despliega dentro de cada institución y corresponde al RF-21 del proyecto final.
+La plataforma administra planes, crea instituciones independientes en AWS, ejecuta despliegues con Terraform o CloudFormation y registra operaciones de suspensión, reanudación, respaldo, restauración y monitoreo. La aplicación de asistencia descrita a continuación se despliega dentro de cada institución y corresponde al RF-21 de los requerimientos del proyecto académico.
 
 ## Aplicación de asistencia
 
